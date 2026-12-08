@@ -3,9 +3,9 @@
 ml engineer at Booz Allen Hamilton. these days that mostly means LLM workflows and ML infra for federal platforms.
 
 - building ML infra for a fraud prevention pipeline at a undisclosed agency: LLM orchestration, guardrails, keeping things from going sideways
-- hacked together a multi-agent prototype on Databricks that turns logistics data into parts recipes and inventory checks
-- orchestrated a document-intelligence pipeline for Fortive at Sogeti/Capgemini
-- got published in *Scientific Reports* (Nature Portfolio)
+- hacked together a multi-agent prototype on Databricks that turns logistics data into parts recipes and inventory checks for military use-cases
+- orchestrated a document-intelligence pipeline for lease documents at Sogeti/Capgemini
+- got published in *Scientific Reports* (Nature Portfolio) 
 - placed top 50 globally (15th in the US) in IMC Prosperity 2025
 - hackathon regular, projects are on [Devpost](https://devpost.com/rahulrengan4098)
 
