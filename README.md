@@ -23,4 +23,4 @@ ml engineer at Booz Allen Hamilton. these days that mostly means LLM workflows a
 
 B.S. Data Science, Virginia Tech · active Secret clearance
 
-📫 [LinkedIn](https://www.linkedin.com/in/rahulr1006/) · rahulrengan4098@gmail.com
+📫 [LinkedIn](https://www.linkedin.com/in/rahulr1006/) · rahulrengan2003@gmail.com
